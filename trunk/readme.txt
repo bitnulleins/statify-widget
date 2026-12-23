@@ -195,6 +195,18 @@ Properties
 
 == Changelog ==
 
+= 1.5.0 =
+
+* Improved homepage URL detection and normalization.
+* Fixed static homepage ID mapping.
+* Corrected post view aggregation and sorting.
+* Fixed category filtering.
+* Improved empty-data handling.
+* Optimized database queries and caching.
+* Hardened shortcode output and input validation.
+* Prevented unintended queries when no post IDs are found.
+* Added support for tracking the WordPress posts page ("Blog") as a separate entry when a static homepage is configured. 
+
 = 1.4.9 =
 
 * Fix widget update function for title update
