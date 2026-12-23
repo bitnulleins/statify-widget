@@ -5,7 +5,7 @@ Description: Widget for popular pages, posts and other custom content types – 
 Text Domain: statify-widget
 Author: Finn Dohrn
 Author URI: http://www.bit01.de/
-Plugin URI: http://www.bit01.de/blog/statify-widget/
+Plugin URI: https://wordpress.org/plugins/statify-widget/
 Version: 1.5.0
 */
 
